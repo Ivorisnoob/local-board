@@ -154,3 +154,17 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer utilities {
+  /* Subtle dotted grid background for the whiteboard */
+  .dot-grid {
+    background-color: var(--color-background);
+    background-image:
+      radial-gradient(circle at 1px 1px, color-mix(in oklab, var(--color-muted) 35%, transparent) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+  .dark .dot-grid {
+    background-image:
+      radial-gradient(circle at 1px 1px, color-mix(in oklab, var(--color-muted) 55%, transparent) 1px, transparent 0);
+  }
+}
